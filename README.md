@@ -6,7 +6,7 @@
 
 <p><sub>FULL-STACK DEVELOPMENT · APPLIED AI · ACCESSIBILITY</sub></p>
 
-<p><strong><big>Kiran Shetty</big></strong></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="./assets/kiran-shetty-title-light.svg" /><img src="./assets/kiran-shetty-title.svg" width="300" alt="Kiran Shetty" /></picture></p>
 
 <p><strong>Building useful software and sharing the work in public.</strong></p>
 
