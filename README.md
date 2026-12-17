@@ -32,26 +32,21 @@
 
 <h2>Selected work</h2>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top">
 <h3><a href="https://github.com/Kiran-Shetty-afk/POS---System-frontend">Inventa POS</a></h3>
-<p>A multi-store point-of-sale and inventory platform for sales, billing, refunds, and analytics, with ML services for forecasting and fraud scoring.</p>
-<p><sub>React · Spring Boot · FastAPI · MySQL · Docker</sub></p>
-</td>
-<td width="33%" valign="top">
+<h4>Full-stack retail management for multi-store operations</h4>
+<p>Developed a full-stack retail management platform using React, Spring Boot microservices, and a Python FastAPI machine-learning service. Implemented role-based workflows for store and branch management, inventory, sales, refunds, billing, and analytics. Machine-learning APIs provide demand forecasting, price recommendations, and fraud scoring.</p>
+<p><strong>Tech stack:</strong> React · Spring Boot · FastAPI · MySQL · JWT · Docker Compose · Eureka · Spring Cloud Gateway · Prometheus · Grafana · GitHub Actions · Jenkins</p>
+
 <h3><a href="https://github.com/Kiran-Shetty-afk/accessai">AccessAI</a></h3>
-<p>An AI-powered accessibility platform with sign language recognition, voice navigation, text simplification, image descriptions, and speech assistance.</p>
-<p><sub>React · FastAPI · TensorFlow · MediaPipe · Hugging Face</sub></p>
-<p><strong>Built AccessAI, an accessibility platform recognized with 4th place at the NMIMS Tech Hackathon on Disability Inclusion.</strong></p>
-</td>
-<td width="33%" valign="top">
+<h4>AI-powered accessibility tools for more inclusive experiences</h4>
+<p>Developed an AI-powered accessibility platform using FastAPI, React, TensorFlow, MediaPipe, and Hugging Face APIs. Implemented sign language recognition, voice navigation, text simplification, image descriptions, and speech assistance. Added JWT authentication, accessibility profiles, and WebSocket-based sign language video communication.</p>
+<p><strong>Tech stack:</strong> React · FastAPI · TensorFlow · MediaPipe · Hugging Face · JWT · WebSockets</p>
+<p>🏆 <strong>4th place</strong>, NMIMS Tech Hackathon on Disability Inclusion</p>
+
 <h3><a href="https://github.com/Kiran-Shetty-afk/RepoMind">RepoMind</a></h3>
-<p>An AI-powered software engineering intelligence platform for repository analysis, code understanding, documentation, and natural-language queries.</p>
-<p><sub>Next.js · TypeScript · RAG · PostgreSQL · GitHub APIs</sub></p>
-</td>
-</tr>
-</table>
+<h4>AI-powered repository analysis and engineering intelligence</h4>
+<p>Designed and developed an AI-powered software engineering intelligence platform using Next.js, TypeScript, LLMs, RAG, vector embeddings, PostgreSQL, and GitHub APIs. Built repository analysis, code understanding, documentation, API and database schema exploration, natural-language queries, AI-generated SQL, and automated analytics dashboards to support developer productivity, project onboarding, and data-driven decisions.</p>
+<p><strong>Tech stack:</strong> Next.js · TypeScript · LLMs · RAG · Vector embeddings · PostgreSQL · GitHub APIs</p>
 
 <h2>Technical toolkit</h2>
 
