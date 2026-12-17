@@ -2,7 +2,7 @@
 
 <table width="100%">
 <tr>
-<td width="68%" valign="middle">
+<td width="55%" valign="middle">
 
 <p><sub>FULL-STACK DEVELOPMENT · APPLIED AI · ACCESSIBILITY</sub></p>
 
@@ -13,8 +13,8 @@
 <p><a href="https://github.com/Kiran-Shetty-afk">GitHub</a></p>
 
 </td>
-<td width="32%" align="center" valign="middle">
-<img src="https://github.com/Kiran-Shetty-afk/Kiran-Shetty-afk/raw/main/codex-clipboard-7a2e2eba-9d07-4dc4-9e0c-042437d48d8c.gif" width="360" alt="Snorlax coding at a desk" />
+<td width="45%" align="center" valign="middle">
+<img src="https://github.com/Kiran-Shetty-afk/Kiran-Shetty-afk/raw/main/codex-clipboard-7a2e2eba-9d07-4dc4-9e0c-042437d48d8c.gif" width="420" alt="Snorlax coding at a desk" />
 </td>
 </tr>
 </table>
