@@ -24,9 +24,9 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><p><img src="./assets/icon-code.svg" width="28" alt="" /> <strong>Full-stack products</strong></p><p>React, Spring Boot, and FastAPI working together in complete product workflows.</p></td>
-<td width="33%" valign="top"><p><img src="./assets/icon-ai.svg" width="28" alt="" /> <strong>Applied AI</strong></p><p>Forecasting, fraud scoring, and repository insights powered by machine learning and LLMs.</p></td>
-<td width="33%" valign="top"><p><img src="./assets/icon-accessibility.svg" width="28" alt="" /> <strong>Inclusive technology</strong></p><p>AccessAI combines sign-language recognition, voice navigation, and speech assistance.</p></td>
+<td width="33%" valign="top"><p><img src="./assets/icon-code.svg" width="18" align="absmiddle" alt="" /> <strong>Full-stack products</strong></p><p>React, Spring Boot, and FastAPI for complete product workflows.</p></td>
+<td width="33%" valign="top"><p><img src="./assets/icon-ai.svg" width="18" align="absmiddle" alt="" /> <strong>Applied AI</strong></p><p>Forecasting, fraud scoring, and repository insights with ML and LLMs.</p></td>
+<td width="33%" valign="top"><p><img src="./assets/icon-accessibility.svg" width="18" align="absmiddle" alt="" /> <strong>Inclusive technology</strong></p><p>AccessAI: sign-language recognition, voice navigation, and speech support.</p></td>
 </tr>
 </table>
 
