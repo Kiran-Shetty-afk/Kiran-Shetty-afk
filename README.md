@@ -6,11 +6,11 @@
 
 <p><sub>FULL-STACK DEVELOPMENT · APPLIED AI · ACCESSIBILITY</sub></p>
 
-<h1>Kiran Shetty</h1>
+<p><strong><big>Kiran Shetty</big></strong></p>
 
 <p><strong>Building useful software and sharing the work in public.</strong></p>
 
-<p><a href="https://www.linkedin.com/in/kiran-shetty-a124ba200/">LinkedIn</a></p>
+<p><a href="https://www.linkedin.com/in/kiran-shetty-a124ba200/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a></p>
 
 </td>
 <td width="45%" align="center" valign="middle">
