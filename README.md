@@ -24,9 +24,9 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Full-stack apps</h3><p>React interfaces, Java and Spring Boot services, and Python APIs.</p></td>
-<td width="33%" valign="top"><h3>Applied AI</h3><p>Practical machine learning and LLM features built into real products.</p></td>
-<td width="33%" valign="top"><h3>Accessible technology</h3><p>Tools that make digital experiences easier to use.</p></td>
+<td width="33%" valign="top"><h3>🚀 <a href="https://github.com/Kiran-Shetty-afk/POS---System-frontend">Full-stack products</a></h3><p>React interfaces, Spring Boot services, and Python APIs behind real retail workflows.</p></td>
+<td width="33%" valign="top"><h3>🧠 Applied AI</h3><p>Machine learning and LLMs put to work in forecasting, fraud scoring, and repository insights.</p></td>
+<td width="33%" valign="top"><h3>♿ Inclusive technology</h3><p>Accessible experiences with sign-language recognition, voice navigation, and speech support.</p></td>
 </tr>
 </table>
 
