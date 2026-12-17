@@ -24,9 +24,9 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><p><img src="https://img.shields.io/badge/01-BUILD-1f6feb?style=flat-square" alt="01 Build" /></p><h3>Full-stack products</h3><p>React interfaces, Spring Boot services, and FastAPI powering complete product workflows.</p></td>
-<td width="33%" valign="top"><p><img src="https://img.shields.io/badge/02-APPLIED_AI-8957e5?style=flat-square" alt="02 Applied AI" /></p><h3>Applied AI</h3><p>Forecasting, fraud scoring, and repository intelligence built into useful tools.</p></td>
-<td width="33%" valign="top"><p><img src="https://img.shields.io/badge/03-ACCESSIBILITY-238636?style=flat-square" alt="03 Accessibility" /></p><h3>Inclusive technology</h3><p>AccessAI brings sign-language recognition, voice navigation, and speech assistance together.</p></td>
+<td width="33%" valign="top"><p><img src="./assets/icon-code.svg" width="28" alt="" /> <strong>Full-stack products</strong></p><p>React, Spring Boot, and FastAPI working together in complete product workflows.</p></td>
+<td width="33%" valign="top"><p><img src="./assets/icon-ai.svg" width="28" alt="" /> <strong>Applied AI</strong></p><p>Forecasting, fraud scoring, and repository insights powered by machine learning and LLMs.</p></td>
+<td width="33%" valign="top"><p><img src="./assets/icon-accessibility.svg" width="28" alt="" /> <strong>Inclusive technology</strong></p><p>AccessAI combines sign-language recognition, voice navigation, and speech assistance.</p></td>
 </tr>
 </table>
 
