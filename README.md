@@ -14,7 +14,7 @@
 
 </td>
 <td width="32%" align="center" valign="middle">
-<img src="https://github.com/Kiran-Shetty-afk/Kiran-Shetty-afk/raw/main/codex-clipboard-7a2e2eba-9d07-4dc4-9e0c-042437d48d8c.gif" width="300" alt="Snorlax coding at a desk" />
+<img src="https://github.com/Kiran-Shetty-afk/Kiran-Shetty-afk/raw/main/codex-clipboard-7a2e2eba-9d07-4dc4-9e0c-042437d48d8c.gif" width="360" alt="Snorlax coding at a desk" />
 </td>
 </tr>
 </table>
@@ -46,7 +46,7 @@
 <p><strong>Built AccessAI, an accessibility platform recognized with 4th place at the NMIMS Tech Hackathon on Disability Inclusion.</strong></p>
 </td>
 <td width="33%" valign="top">
-<h3>RepoMind</h3>
+<h3><a href="https://github.com/Kiran-Shetty-afk/RepoMind">RepoMind</a></h3>
 <p>An AI-powered software engineering intelligence platform for repository analysis, code understanding, documentation, and natural-language queries.</p>
 <p><sub>Next.js · TypeScript · RAG · PostgreSQL · GitHub APIs</sub></p>
 </td>
